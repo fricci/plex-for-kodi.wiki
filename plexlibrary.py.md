@@ -1,0 +1,1 @@
+Plexlibrary.py should be extends with method to handle directories. To the proper service invocations, check [[this|Webservice-to-use]]
